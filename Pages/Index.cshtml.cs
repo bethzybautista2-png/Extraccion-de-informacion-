@@ -39,17 +39,17 @@ namespace SACAR_INFO.Pages
             {
                 var wsGenerales = workbook.Worksheets.Add("Datos generales");
                 string[] cabecerasGenerales = {
-                    "AsignaciÛn", "Contrato", "No. de Contrato", "Pozo", "Estado del pozo",
-                    "Fecha de levantamiento", "Estado", "Municipio", "EstaciÛn de RecolecciÛn", "Campo",
-                    "Coordenadas WGS84", "TelemetrÌa", "Sistema de InyecciÛn", "Colgador", "V·lvula Motora", "Capacidad v·lvula motora [psi]",
-                    "Marca de bomba","Equipo", "PresiÛn LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
+                    "Asignaci√≥n", "Contrato", "No. de Contrato", "Pozo", "Estado del pozo",
+                    "Fecha de levantamiento", "Estado", "Municipio", "Estaci√≥n de Recolecci√≥n", "Campo",
+                    "Coordenadas WGS84", "Telemetr√≠a", "Sistema de Inyecci√≥n", "Colgador", "V√°lvula Motora", "Capacidad v√°lvula motora [psi]",
+                    "Marca de bomba","Equipo", "Presi√≥n LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
                     "Personal validador", "Cargo validador"
                 };
                 for (int i = 0; i < cabecerasGenerales.Length; i++)
                     wsGenerales.Cell(1, i + 1).Value = cabecerasGenerales[i];
 
                 var wsComponentes = workbook.Worksheets.Add("Componentes");
-                string[] cabecerasComponentes = { "Pozo", "Componente", "Di·metro [in]", "Anillo", "Libraje [psi]" };
+                string[] cabecerasComponentes = { "Pozo", "Componente", "Di√°metro [in]", "Anillo", "Libraje [psi]" };
                 for (int i = 0; i < cabecerasComponentes.Length; i++)
                     wsComponentes.Cell(1, i + 1).Value = cabecerasComponentes[i];
 
@@ -75,17 +75,17 @@ namespace SACAR_INFO.Pages
                         wsGenerales.Cell(filaGen, 6).Value = datos.GetValueOrDefault("Fecha de levantamiento");
                         wsGenerales.Cell(filaGen, 7).Value = datos.GetValueOrDefault("Estado");
                         wsGenerales.Cell(filaGen, 8).Value = datos.GetValueOrDefault("Municipio");
-                        wsGenerales.Cell(filaGen, 9).Value = datos.GetValueOrDefault("EstaciÛn de RecolecciÛn");
+                        wsGenerales.Cell(filaGen, 9).Value = datos.GetValueOrDefault("Estaci√≥n de Recolecci√≥n");
                         wsGenerales.Cell(filaGen, 10).Value = datos.GetValueOrDefault("Campo");
                         wsGenerales.Cell(filaGen, 11).Value = datos.GetValueOrDefault("Coordenadas WGS84");
-                        wsGenerales.Cell(filaGen, 12).Value = datos.GetValueOrDefault("TelemetrÌa");
-                        wsGenerales.Cell(filaGen, 13).Value = datos.GetValueOrDefault("Sistema de InyecciÛn");
+                        wsGenerales.Cell(filaGen, 12).Value = datos.GetValueOrDefault("Telemetr√≠a");
+                        wsGenerales.Cell(filaGen, 13).Value = datos.GetValueOrDefault("Sistema de Inyecci√≥n");
                         wsGenerales.Cell(filaGen, 14).Value = datos.GetValueOrDefault("Colgador");
-                        wsGenerales.Cell(filaGen, 15).Value = datos.GetValueOrDefault("V·lvula Motora");
-                        wsGenerales.Cell(filaGen, 16).Value = datos.GetValueOrDefault("Capacidad v·lvula motora [psi]");
+                        wsGenerales.Cell(filaGen, 15).Value = datos.GetValueOrDefault("V√°lvula Motora");
+                        wsGenerales.Cell(filaGen, 16).Value = datos.GetValueOrDefault("Capacidad v√°lvula motora [psi]");
                         wsGenerales.Cell(filaGen, 17).Value = datos.GetValueOrDefault("Marca de bomba");
                         wsGenerales.Cell(filaGen, 18).Value = datos.GetValueOrDefault("Equipo");
-                        wsGenerales.Cell(filaGen, 19).Value = datos.GetValueOrDefault("PresiÛn LDD [psi]");
+                        wsGenerales.Cell(filaGen, 19).Value = datos.GetValueOrDefault("Presi√≥n LDD [psi]");
                         wsGenerales.Cell(filaGen, 20).Value = datos.GetValueOrDefault("Libraje");
                         wsGenerales.Cell(filaGen, 21).Value = datos.GetValueOrDefault("Personal responsable");
                         wsGenerales.Cell(filaGen, 22).Value = datos.GetValueOrDefault("Cargo responsable");
@@ -149,19 +149,19 @@ namespace SACAR_INFO.Pages
 
                                 var wsGen = workbook.Worksheets.Add("Datos generales");
                                 string[] camposIndividuales = {
-                                    "AsignaciÛn", "Contrato", "No. de Contrato", "Pozo", "Estado del pozo",
-                                    "Fecha de levantamiento", "Estado", "Municipio", "EstaciÛn de RecolecciÛn", "Campo",
-                                    "Coordenadas WGS84", "TelemetrÌa", "Sistema de InyecciÛn", "Colgador", "V·lvula Motora",
-                                    "Capacidad v·lvula motora [psi]",
-                                    "Marca de bomba",  "Equipo", "PresiÛn LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
+                                    "Asignaci√≥n", "Contrato", "No. de Contrato", "Pozo", "Estado del pozo",
+                                    "Fecha de levantamiento", "Estado", "Municipio", "Estaci√≥n de Recolecci√≥n", "Campo",
+                                    "Coordenadas WGS84", "Telemetr√≠a", "Sistema de Inyecci√≥n", "Colgador", "V√°lvula Motora",
+                                    "Capacidad v√°lvula motora [psi]",
+                                    "Marca de bomba",  "Equipo", "Presi√≥n LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
                                     "Personal validador", "Cargo validador"
                                 };
 
                                 string[] llaves = {
                                     "Asignacion", "Contrato", "NoContrato", "Pozo", "Estado del pozo",
-                                    "Fecha de levantamiento", "Estado", "Municipio", "EstaciÛn de RecolecciÛn", "Campo",
-                                    "Coordenadas WGS84", "TelemetrÌa", "Sistema de InyecciÛn", "Colgador", "V·lvula Motora", "Capacidad v·lvula motora [psi]",
-                                    "Marca de bomba", "Equipo", "PresiÛn LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
+                                    "Fecha de levantamiento", "Estado", "Municipio", "Estaci√≥n de Recolecci√≥n", "Campo",
+                                    "Coordenadas WGS84", "Telemetr√≠a", "Sistema de Inyecci√≥n", "Colgador", "V√°lvula Motora", "Capacidad v√°lvula motora [psi]",
+                                    "Marca de bomba", "Equipo", "Presi√≥n LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
                                     "Personal validador", "Cargo validador"
                                 };
 
@@ -173,7 +173,7 @@ namespace SACAR_INFO.Pages
                                 wsGen.Range(1, 1, 2, camposIndividuales.Length).CreateTable();
 
                                 var wsComp = workbook.Worksheets.Add("Componentes");
-                                string[] cabCompInd = { "Componente", "Di·metro [in]", "Anillo", "Libraje [psi]" };
+                                string[] cabCompInd = { "Componente", "Di√°metro [in]", "Anillo", "Libraje [psi]" };
                                 for (int i = 0; i < cabCompInd.Length; i++)
                                     wsComp.Cell(1, i + 1).Value = cabCompInd[i];
 
@@ -209,7 +209,7 @@ namespace SACAR_INFO.Pages
         }
 
         // ==========================================
-        // EXTRACCI”N DE TEXTO DESDE EL PDF
+        // EXTRACCI√ìN DE TEXTO DESDE EL PDF
         // ==========================================
         private ResultadoPdfModel ExtraerDatosDelPdf(Stream stream)
         {
@@ -218,9 +218,9 @@ namespace SACAR_INFO.Pages
 
             string[] llaves = {
                 "Asignacion", "Contrato", "NoContrato", "Pozo", "Estado del pozo",
-                "Fecha de levantamiento", "Estado", "Municipio", "EstaciÛn de RecolecciÛn", "Campo",
-                "Coordenadas WGS84", "TelemetrÌa", "Sistema de InyecciÛn", "Colgador", "V·lvula Motora", "Capacidad v·lvula motora [psi]",
-                "Marca de bomba", "Equipo", "PresiÛn LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
+                "Fecha de levantamiento", "Estado", "Municipio", "Estaci√≥n de Recolecci√≥n", "Campo",
+                "Coordenadas WGS84", "Telemetr√≠a", "Sistema de Inyecci√≥n", "Colgador", "V√°lvula Motora", "Capacidad v√°lvula motora [psi]",
+                "Marca de bomba", "Equipo", "Presi√≥n LDD [psi]", "Libraje", "Personal responsable", "Cargo responsable",
                 "Personal validador", "Cargo validador",
             };
 
@@ -239,7 +239,7 @@ namespace SACAR_INFO.Pages
                     {
                         var words = page.GetWords()?.ToList() ?? new List<UglyToad.PdfPig.Content.Word>();
 
-                        // 1. AsignaciÛn
+                        // 1. Asignaci√≥n
                         string asignacionCompleta = "";
                         var palabraAdm = words.FirstOrDefault(w => w.Text.Contains("ADM-"));
                         if (palabraAdm != null)
@@ -364,9 +364,9 @@ namespace SACAR_INFO.Pages
                         }
                         dict["Pozo"] = PozoCompleta;
 
-                        // 8. EstaciÛn de RecolecciÛn
+                        // 8. Estaci√≥n de Recolecci√≥n
                         string estacionCompleta = "";
-                        var palabraEstacion = words.FirstOrDefault(w => w.Text.Contains("EstaciÛn de RecolecciÛn") || w.Text.Contains("RecolecciÛn"));
+                        var palabraEstacion = words.FirstOrDefault(w => w.Text.Contains("Estaci√≥n de Recolecci√≥n") || w.Text.Contains("Recolecci√≥n"));
                         if (palabraEstacion != null)
                         {
                             double lineaY = palabraEstacion.BoundingBox.Bottom;
@@ -380,30 +380,32 @@ namespace SACAR_INFO.Pages
 
                             estacionCompleta = string.Join(" ", palabrasRenglon.Select(w => w.Text)).Trim();
                         }
-                        dict["EstaciÛn de RecolecciÛn"] = estacionCompleta;
+                        dict["Estaci√≥n de Recolecci√≥n"] = estacionCompleta;
 
-                        // 9. Estado del pozo
+                        // 9. Estado del pozo (Blindado contra desbordamientos)
                         string estadoPozoCompleta = "";
                         var palabraPozoEncontrada = words.FirstOrDefault(w => w.Text.Contains("Pozo:"));
-                        if (palabraPozoEncontrada != null)
-                        {
-                            double lineaY = palabraPozoEncontrada.BoundingBox.Bottom;
-                            var palabraEstadoInferior = words.FirstOrDefault(w => (w.Text == "Estado:" || w.Text == "Estado") && Math.Abs(w.BoundingBox.Bottom - lineaY) <= 3);
+                      if (palabraPozoEncontrada != null)
+                       {
+                          double lineaY = palabraPozoEncontrada.BoundingBox.Bottom;
+                          var palabraEstadoInferior = words.FirstOrDefault(w => (w.Text == "Estado:" || w.Text == "Estado") && Math.Abs(w.BoundingBox.Bottom - lineaY) <= 5);
 
-                            if (palabraEstadoInferior != null)
-                            {
-                                double inicioX = palabraEstadoInferior.BoundingBox.Right;
-                                var palabraTope = words.FirstOrDefault(w => (w.Text.Contains("EstaciÛn") || w.Text.Contains("Fecha")) && Math.Abs(w.BoundingBox.Bottom - lineaY) <= 3 && w.BoundingBox.Left > inicioX);
-                                double finX = palabraTope != null ? palabraTope.BoundingBox.Left : double.MaxValue;
+                     if (palabraEstadoInferior != null)
+                       {
+                           double inicioX = palabraEstadoInferior.BoundingBox.Right;
+        
+                       // Buscamos el tope si existe, pero si es null, le damos un ancho m√°ximo estricto de 120 p√≠xeles
+                        var palabraTope = words.FirstOrDefault(w => (w.Text.Contains("Estaci√≥n") || w.Text.Contains("Fecha")) && Math.Abs(w.BoundingBox.Bottom - lineaY) <= 5 && w.BoundingBox.Left > inicioX);
+                       double finX = palabraTope != null ? palabraTope.BoundingBox.Left : (inicioX + 120); 
+             
+                     var palabrasRenglon = words
+                     .Where(w => Math.Abs(w.BoundingBox.Bottom - lineaY) <= 5 && w.BoundingBox.Left >= inicioX && w.BoundingBox.Left < finX)
+                      .OrderBy(w => w.BoundingBox.Left);
 
-                                var palabrasRenglon = words
-                                    .Where(w => Math.Abs(w.BoundingBox.Bottom - lineaY) <= 3 && w.BoundingBox.Left >= inicioX && w.BoundingBox.Left < finX)
-                                    .OrderBy(w => w.BoundingBox.Left);
-
-                                estadoPozoCompleta = string.Join(" ", palabrasRenglon.Select(w => w.Text)).Trim();
-                            }
-                        }
-                        dict["Estado del pozo"] = estadoPozoCompleta;
+                    estadoPozoCompleta = string.Join(" ", palabrasRenglon.Select(w => w.Text)).Trim();
+                     }
+                   }
+                   dict["Estado del pozo"] = estadoPozoCompleta;
 
                         // 10. Fecha de levantamiento
                         string fechaLevantamientoCompleta = "";
@@ -438,9 +440,9 @@ namespace SACAR_INFO.Pages
                         }
                         dict["Coordenadas WGS84"] = coordenadasCompleta;
 
-                        // 12. TelemetrÌa
+                        // 12. Telemetr√≠a
                         string telemetriaCompleta = "";
-                        var palabraTelemetria = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("TelemetrÌa"));
+                        var palabraTelemetria = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("Telemetr√≠a"));
                         if (palabraTelemetria != null)
                         {
                             double minX = palabraTelemetria.BoundingBox.Left - 10;
@@ -457,11 +459,11 @@ namespace SACAR_INFO.Pages
                                 telemetriaCompleta = palabraAbajo.Text.Replace("(", "").Replace(")", "").Replace(":", "").Trim();
                             }
                         }
-                        dict["TelemetrÌa"] = telemetriaCompleta;
+                        dict["Telemetr√≠a"] = telemetriaCompleta;
 
-                        // 13. Sistema de InyecciÛn
+                        // 13. Sistema de Inyecci√≥n
                         string sistemaInyeccionCompleta = "";
-                        var palabraInyeccion = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("InyecciÛn"));
+                        var palabraInyeccion = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("Inyecci√≥n"));
                         if (palabraInyeccion != null)
                         {
                             double lineaY = palabraInyeccion.BoundingBox.Bottom;
@@ -473,7 +475,7 @@ namespace SACAR_INFO.Pages
 
                             sistemaInyeccionCompleta = string.Join(" ", palabrasRenglon.Select(w => w.Text)).Replace("(", "").Replace(")", "").Replace("SI/NO", "").Replace(":", "").Trim();
                         }
-                        dict["Sistema de InyecciÛn"] = sistemaInyeccionCompleta;
+                        dict["Sistema de Inyecci√≥n"] = sistemaInyeccionCompleta;
 
                         // 14. Colgador
                         string colgadorCompleta = "";
@@ -491,7 +493,7 @@ namespace SACAR_INFO.Pages
                         }
                         dict["Colgador"] = colgadorCompleta;
 
-                        // 15. V·lvula Motora
+                        // 15. V√°lvula Motora
                         string valvulaMotoraCompleta = "";
                         var palabraMotora = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("Motora") && w.BoundingBox.Top > 300 && w.BoundingBox.Top < 600);
                         if (palabraMotora != null)
@@ -504,12 +506,12 @@ namespace SACAR_INFO.Pages
 
                             valvulaMotoraCompleta = string.Join(" ", palabrasRenglon.Select(w => w.Text)).Replace("(", "").Replace(")", "").Replace("SI/NO", "").Replace(":", "").Trim();
                         }
-                        dict["V·lvula Motora"] = valvulaMotoraCompleta;
+                        dict["V√°lvula Motora"] = valvulaMotoraCompleta;
 
                        
 
 
-                        // 17. Capacidad v·lvula motora [psi]
+                        // 17. Capacidad v√°lvula motora [psi]
                         string capacidadValvulaMotora = "";
                         var palabraCapacidadVM = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("Capacidad") && w.BoundingBox.Top > 350 && w.BoundingBox.Top < 650);
                         if (palabraCapacidadVM != null)
@@ -521,10 +523,10 @@ namespace SACAR_INFO.Pages
                                 .OrderBy(w => w.BoundingBox.Left);
 
                             string textoExtraido = string.Join(" ", palabrasRenglon.Select(w => w.Text)).Replace("[psi]", "").Replace("psi", "").Replace(":", "").Trim();
-                            if (textoExtraido.Contains("InstrumentaciÛn") || textoExtraido.Contains("SI")) textoExtraido = "";
+                            if (textoExtraido.Contains("Instrumentaci√≥n") || textoExtraido.Contains("SI")) textoExtraido = "";
                             capacidadValvulaMotora = textoExtraido;
                         }
-                        dict["Capacidad v·lvula motora [psi]"] = capacidadValvulaMotora;
+                        dict["Capacidad v√°lvula motora [psi]"] = capacidadValvulaMotora;
 
                         
 
@@ -562,7 +564,7 @@ namespace SACAR_INFO.Pages
                         }
                         dict["Equipo"] = equipoCompleta;
 
-                        // 22. PresiÛn LDD [psi]
+                        // 22. Presi√≥n LDD [psi]
                         string presionLddCompleta = "";
                         var palabraLdd = words.FirstOrDefault(w => w?.Text != null && w.Text.Contains("LDD", StringComparison.OrdinalIgnoreCase));
                         if (palabraLdd != null)
@@ -581,7 +583,7 @@ namespace SACAR_INFO.Pages
                                 presionLddCompleta = candidato.Text.Trim();
                             }
                         }
-                        dict["PresiÛn LDD [psi]"] = presionLddCompleta;
+                        dict["Presi√≥n LDD [psi]"] = presionLddCompleta;
 
                         // 23. Libraje
                         string librajeCompleto = "";
@@ -594,14 +596,14 @@ namespace SACAR_INFO.Pages
                             if (palabrasEnRenglon.Any())
                             {
                                 string textoRenglon = string.Join(" ", palabrasEnRenglon.Select(f => f.Text
-                                 .Replace("¡rbol:", "").Trim()));
+                                 .Replace("√Årbol:", "").Trim()));
                                 var match = Regex.Match(textoRenglon, @"Libraje[:\s]*(.*)", RegexOptions.IgnoreCase);
                                 if (match.Success)
                                 {
                                     string extraido = match.Groups[1].Value.Trim();
                                     int indexSistema = extraido.IndexOf("Sistema", StringComparison.OrdinalIgnoreCase);
                                     if (indexSistema >= 0) extraido = extraido.Substring(0, indexSistema).Trim();
-                                    extraido = Regex.Replace(extraido, @"^Medio(\s+¡rbol)?[:\s]*", "", RegexOptions.IgnoreCase).Trim();
+                                    extraido = Regex.Replace(extraido, @"^Medio(\s+√Årbol)?[:\s]*", "", RegexOptions.IgnoreCase).Trim();
                                     librajeCompleto = extraido;
                                 }
                             }
@@ -610,20 +612,20 @@ namespace SACAR_INFO.Pages
 
                        
 
-                        // EXTRACCI”N DIN¡MICA DE LOS 24 COMPONENTES REALES DESDE EL PDF
+                        // EXTRACCI√ìN DIN√ÅMICA DE LOS 24 COMPONENTES REALES DESDE EL PDF
                         string[] listaComponentesNombres = {
-                            "1.-V·lvula de Sondeo", "2.-V·lvula maestra superior", "3.-V·lvula maestra inferior",
-                            "4.-V·lvula lateral izquierda interna del ·rbol de producciÛn (TP2)", "5.-V·lvula lateral izquierda externa del ·rbol de producciÛn (TP2)",
+                            "1.-V√°lvula de Sondeo", "2.-V√°lvula maestra superior", "3.-V√°lvula maestra inferior",
+                            "4.-V√°lvula lateral izquierda interna del √°rbol de producci√≥n (TP2)", "5.-V√°lvula lateral izquierda externa del √°rbol de producci√≥n (TP2)",
                             "6.-Cruz de Flujo (Medida Vertical)", "6.-Cruz de Flujo (Medida Horizontal)",
-                            "7.-V·lvula lateral derecha interna del ·rbol de producciÛn (TP1)", "8.-V·lvula lateral derecha externa del ·rbol de producciÛn (TP1)",
-                            "9.-Brida Adaptadora de Sello (Bonete)", "10.-V·lvula lateral izquierda externa del cabezal de producciÛn SecciÛn B (TR2)",
-                            "11.-V·lvula lateral izquierda interna del cabezal de producciÛn SecciÛn B (TR2)", "12.-Cabezal de producciÛn",
-                            "13.-V·lvula lateral derecha interna del cabezal de producciÛn SecciÛn B (TR1)", "14.-V·lvula lateral derecha externa del cabezal de producciÛn SecciÛn B (TR1)",
-                            "15.-V·lvula lateral izquierda externa del cabezal de producciÛn SecciÛn A", "16.-V·lvula lateral izquierda interna del cabezal de producciÛn SecciÛn A",
-                            "17.-V·lvula lateral derecha interna del cabezal de producciÛn SecciÛn A", "18.-V·lvula lateral derecha externa del cabezal de producciÛn SecciÛn A",
+                            "7.-V√°lvula lateral derecha interna del √°rbol de producci√≥n (TP1)", "8.-V√°lvula lateral derecha externa del √°rbol de producci√≥n (TP1)",
+                            "9.-Brida Adaptadora de Sello (Bonete)", "10.-V√°lvula lateral izquierda externa del cabezal de producci√≥n Secci√≥n B (TR2)",
+                            "11.-V√°lvula lateral izquierda interna del cabezal de producci√≥n Secci√≥n B (TR2)", "12.-Cabezal de producci√≥n",
+                            "13.-V√°lvula lateral derecha interna del cabezal de producci√≥n Secci√≥n B (TR1)", "14.-V√°lvula lateral derecha externa del cabezal de producci√≥n Secci√≥n B (TR1)",
+                            "15.-V√°lvula lateral izquierda externa del cabezal de producci√≥n Secci√≥n A", "16.-V√°lvula lateral izquierda interna del cabezal de producci√≥n Secci√≥n A",
+                            "17.-V√°lvula lateral derecha interna del cabezal de producci√≥n Secci√≥n A", "18.-V√°lvula lateral derecha externa del cabezal de producci√≥n Secci√≥n A",
                             "19.-Adaptador de Prueba de Fondo (Cachucha)", "20.-Porta Estrangulador (Izquierdo)", "21.-Porta Estrangulador (Derecho)",
-                            "22.-Brida CompaÒera Lateral Izquierdo del ·rbol de producciÛn", "23.-Brida CompaÒera Lateral Derecho del ·rbol de producciÛn",
-                            "24.-Bajante de producciÛn"
+                            "22.-Brida Compa√±era Lateral Izquierdo del √°rbol de producci√≥n", "23.-Brida Compa√±era Lateral Derecho del √°rbol de producci√≥n",
+                            "24.-Bajante de producci√≥n"
                         };
 
                         // Recorremos cada componente de nuestra lista predefinida (del 1 al 24)
@@ -632,7 +634,7 @@ namespace SACAR_INFO.Pages
                             var datosComponente = new Dictionary<string, string>();
                             datosComponente["Componente"] = nombreComponente;
 
-                            // 1. Identificamos la palabra clave ˙nica para buscar el renglÛn
+                            // 1. Identificamos la palabra clave √∫nica para buscar el rengl√≥n
                             string palabraBusqueda = "";
                             if (nombreComponente.Contains("Vertical"))
                             {
@@ -653,7 +655,7 @@ namespace SACAR_INFO.Pages
 
                             if (palabraClave != null)
                             {
-                                // 3. Trazamos la lÌnea horizontal (Y) del renglÛn encontrado con tolerancia de 10 pÌxeles
+                                // 3. Trazamos la l√≠nea horizontal (Y) del rengl√≥n encontrado con tolerancia de 10 p√≠xeles
                                 double lineaY = (palabraClave.BoundingBox.Top + palabraClave.BoundingBox.Bottom) / 2.0;
 
                                 // ==========================================
@@ -668,17 +670,17 @@ namespace SACAR_INFO.Pages
                                 double xLibrajeMin = 340;
                                 double xLibrajeMax = 390;
 
-                                // --- EXTRACCI”N DE DI¡METRO (Permite n˙meros, fracciones y "N/A" impresos) ---
+                                // --- EXTRACCI√ìN DE DI√ÅMETRO (Permite n√∫meros, fracciones y "N/A" impresos) ---
                                 var tokensDiametro = words.Where(w => w?.Text != null &&
                                     Math.Abs(((w.BoundingBox.Top + w.BoundingBox.Bottom) / 2.0) - lineaY) <= 5 &&
                                     w.BoundingBox.Left >= xDiametroMin && w.BoundingBox.Left <= xDiametroMax &&
                                     !w.Text.Contains(":") &&
-                                    !w.Text.Contains("B") && !w.Text.Contains("SecciÛn"))
+                                    !w.Text.Contains("B") && !w.Text.Contains("Secci√≥n"))
                                     .OrderBy(w => w.BoundingBox.Left).ToList();
 
                                 datosComponente["Diametro"] = tokensDiametro.Any() ? string.Join(" ", tokensDiametro.Select(w => w.Text.Trim())) : string.Empty;
 
-                                // --- EXTRACCI”N DE ANILLO (Ya funciona perfecto y captura fielmente el PDF) ---
+                                // --- EXTRACCI√ìN DE ANILLO (Ya funciona perfecto y captura fielmente el PDF) ---
                                 var tokensAnillo = words.Where(w => w.Text != null &&
                                     Math.Abs(((w.BoundingBox.Top + w.BoundingBox.Bottom) / 2.0) - lineaY) <= 5 &&
                                     w.BoundingBox.Left >= xAnilloMin && w.BoundingBox.Left <= xAnilloMax).OrderBy(w => w.BoundingBox.Left).ToList();
@@ -686,7 +688,7 @@ namespace SACAR_INFO.Pages
                                 string textoAnillo = tokensAnillo.Any() ? string.Join(" ", tokensAnillo.Select(w => w.Text.Trim())) : string.Empty;
 
                                 // Si contiene "acceso" pero NO dice ya "sin acceso", lo cambia a "sin acceso". 
-                                // Si ya dice "sin acceso", lo deja exactamente asÌ como viene.
+                                // Si ya dice "sin acceso", lo deja exactamente as√≠ como viene.
                                 if (textoAnillo.Contains("acceso", StringComparison.OrdinalIgnoreCase) &&
                                     !textoAnillo.Contains("sin acceso", StringComparison.OrdinalIgnoreCase))
                                 {
@@ -695,7 +697,7 @@ namespace SACAR_INFO.Pages
 
                                 datosComponente["Anillo"] = textoAnillo;
 
-                                // --- EXTRACCI”N DE LIBRAJE (Captura los n˙meros de presiÛn o "N/A") ---
+                                // --- EXTRACCI√ìN DE LIBRAJE (Captura los n√∫meros de presi√≥n o "N/A") ---
                                 var tokensLibraje = words.Where(w => w?.Text != null &&
                                     Math.Abs(((w.BoundingBox.Top + w.BoundingBox.Bottom) / 2.0) - lineaY) <= 5 &&
                                     w.BoundingBox.Left >= xLibrajeMin && w.BoundingBox.Left <= xLibrajeMax)
@@ -718,7 +720,7 @@ namespace SACAR_INFO.Pages
                         // ==========================================
                         string nombreResponsable = "";
 
-                        // Buscamos la etiqueta "Nombre:" o "Nombre" de manera m·s abierta en la mitad inferior de la p·gina
+                        // Buscamos la etiqueta "Nombre:" o "Nombre" de manera m√°s abierta en la mitad inferior de la p√°gina
                         var lblNombre = words.FirstOrDefault(w => w?.Text != null && (w.Text.Equals("Nombre:", StringComparison.OrdinalIgnoreCase) || w.Text.Equals("Nombre")) && w.BoundingBox.Top > 50 && w.BoundingBox.Top < 800 && w.BoundingBox.Left < 400);
 
                         if (lblNombre != null)
@@ -741,18 +743,18 @@ namespace SACAR_INFO.Pages
                                     .Replace("de Activos", "")
                                     .Replace("Nombre Cargo", "")
                                     .Replace("encargado", "")
-                                    .Replace("del ·rea de (Consorcio) Activos Personal", "")
-                                    .Replace("de ¡ctivos", "")
+                                    .Replace("del √°rea de (Consorcio) Activos Personal", "")
+                                    .Replace("de √Åctivos", "")
 
                                     .Replace("del levantamiento", "")
-                                    .Replace("del ·rea de (Consorcio) Activos", "")
+                                    .Replace("del √°rea de (Consorcio) Activos", "")
 
 
-                                    .Replace("del ·rea (Consorcio)", "")
-                                    .Replace("del ·rea de (Consorcio) ¡ctivos", "")
+                                    .Replace("del √°rea (Consorcio)", "")
+                                    .Replace("del √°rea de (Consorcio) √Åctivos", "")
 
 
-                                    .Replace(" del ·rea", "")
+                                    .Replace(" del √°rea", "")
                                     .Trim();
                             }
                         }
@@ -821,14 +823,14 @@ namespace SACAR_INFO.Pages
 
                                     .Replace("levantamiento", "")
                                     .Replace("Especialista levantamiento", "")
-                                    .Replace("TÈcnico", "")
+                                    .Replace("T√©cnico", "")
                                     .Replace("Cargo", "")
                                     .Replace("Tecnico", "")
                                     .Replace(" C ", "")
                                     .Replace(" C", "")
                                     .Replace("C ", "")
                                     .Replace("\"C\"", "")
-                                    .Replace("LÛpezCastellanos", "LÛpez Castellanos")
+                                    .Replace("L√≥pezCastellanos", "L√≥pez Castellanos")
                                     .Replace("LopezCastellanos", "Lopez Castellanos")
                                     .Replace("astellanos", "Castellanos")
                                     .Replace("CCastellanos", "Castellanos")
