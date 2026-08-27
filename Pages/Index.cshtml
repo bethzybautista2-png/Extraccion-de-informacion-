@@ -1,0 +1,149 @@
+﻿@page
+@model SACAR_INFO.Pages.IndexModel
+@{
+    ViewData["Title"] = "Procesador de Documentos";
+}
+
+<style>
+    /* Estilos personalizados inspirados en el diseño natural/verde */
+    :root {
+        --primary-green: #2d5a3c;
+        --accent-green: #407b55;
+        --light-bg: #f4f7f4;
+        --card-bg: #ffffff;
+        --text-dark: #2c3e35;
+    }
+
+    body {
+        background-color: var(--light-bg);
+        color: var(--text-dark);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .navbar-custom {
+        background-color: var(--card-bg);
+        border-radius: 50px;
+        padding: 15px 30px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        margin-bottom: 30px;
+    }
+
+    .hero-card {
+        background: linear-gradient(rgba(45, 90, 60, 0.85), rgba(45, 90, 60, 0.75)), url('https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&w=1350&q=80');
+        background-size: cover;
+        background-position: center;
+        border-radius: 35px;
+        color: white;
+        padding: 60px 20px;
+        margin-bottom: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .floating-card {
+        background-color: var(--card-bg);
+        border-radius: 30px;
+        padding: 40px;
+        box-shadow: 0 15px 35px rgba(45, 90, 60, 0.08);
+        border: 1px solid #e2ebe3;
+        margin-top: -60px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .btn-custom-primary {
+        background-color: var(--primary-green);
+        color: white;
+        border-radius: 50px;
+        padding: 12px 25px;
+        font-weight: 600;
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+    .btn-custom-primary:hover {
+        background-color: var(--accent-green);
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(45, 90, 60, 0.3);
+    }
+
+    .btn-custom-success {
+        background-color: #388e3c;
+        color: white;
+        border-radius: 50px;
+        padding: 12px 25px;
+        font-weight: 600;
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+    .btn-custom-success:hover {
+        background-color: #2e7d32;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(56, 142, 60, 0.3);
+    }
+
+    .form-control-file-custom {
+        border: 2px dashed #a3c1ad;
+        border-radius: 20px;
+        padding: 30px;
+        background-color: #fafbfc;
+        text-align: center;
+        width: 100%;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .form-control-file-custom:hover {
+        border-color: var(--primary-green);
+        background-color: #f1f7f3;
+    }
+</style>
+
+<div class="container py-4">
+    <!-- Barra de Navegación Estilizada -->
+    <div class="d-flex justify-content-between align-items-center navbar-custom">
+        <h3 class="m-0 fw-bold" style="color: var(--primary-green);"> Informacion</h3>
+        <div>
+            <span class="badge rounded-pill px-3 py-2" style="background-color: #e2ebe3; color: var(--primary-green);">Modo Masivo</span>
+        </div>
+    </div>
+
+    <!-- Sección Hero / Banner Principal -->
+    <div class="hero-card text-center">
+        <h1 class="display-5 fw-bold mb-3">Extraccion de datos</h1>
+        <p class="lead col-lg-8 mx-auto opacity-75">
+            Sube tus archivos PDF en masa y conviértelos de forma automática en reportes de Excel limpios y organizados.
+        </p>
+    </div>
+
+    <!-- Tarjeta Flotante Principal para la Aplicación -->
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            <div class="floating-card text-center">
+                <h3 class="fw-bold mb-4" style="color: var(--text-dark);">Selecciona tus Archivos</h3>
+
+                <form method="post" enctype="multipart/form-data">
+                    <div class="mb-4">
+                        <!-- CORREGIDO: name="ArchivosPdf" sin espacios para que enlacé con tu C# -->
+                        <input type="file" name="ArchivosPdf" multiple class="form-control form-control-file-custom" id="formFile" required />
+                    </div>
+
+                    <p class="text-muted small mb-4">Puedes seleccionar múltiples archivos PDF a la vez manteniendo presionada la tecla Ctrl.</p>
+
+                    <!-- Botones de Acción corregidos con formaction -->
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <button type="submit" formaction="?handler=Consolidado" class="btn btn-primary btn-custom-primary">
+                             Generar 1 Solo Excel (Consolidado)
+                        </button>
+
+                        <button type="submit" formaction="?handler=SeparadosPorTitulo" class="btn btn-success btn-custom-success">
+                             Generar Excels por Separado (ZIP)
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
